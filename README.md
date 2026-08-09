@@ -54,8 +54,3 @@ Power BI Assignment 1 – Table Transformation
   •	Matrix visual demonstrating Calendar table functionality.
 
   •	Optional line/bar chart showing trends by date.
-
-
-Matrix visual demonstrating Calendar table functionality.
-
-Optional line/bar chart showing trends by date.
